@@ -1,0 +1,65 @@
+0	322	assignments/assign1.js
+15	0	assignments/assignment2.1.js
+30	0	assignments/assignment2.js
+0	42	assignment1.html
+0	51	assignment1.js
+322	0	assignments/assign1.js
+106	0	assignments/assignment1.html
+146	0	assignments/assignment1.js
+0	0	eventemitter.js => experiments/eventemitter.js
+0	0	{fsmodule => experiments/fsmodule}/async.js
+0	0	{fsmodule => experiments/fsmodule}/fssync.js
+0	0	{fsmodule => experiments/fsmodule}/promise_new.txt
+0	0	{fsmodule => experiments/fsmodule}/promisesthencatch.js
+0	0	{fsmodule => experiments/fsmodule}/sample.txt
+0	0	{fsmodule => experiments/fsmodule}/student.txt
+0	0	http_server.js => experiments/http_server.js
+42	0	assignment1.html
+51	0	assignment1.js
+12	0	http_server.js
+42	0	assignment1.html
+51	0	assignment1.js
+12	0	http_server.js
+47	0	async.js
+28	0	fssync.js
+1	0	promise_new.txt
+41	0	promisesthencatch.js
+2	0	sample.txt
+2	0	student.txt
+-	-	FSD_syllabus.pdf
+-	-	FSD_workbook_1.pdf
+24	0	calculator.html
+0	0	calculator.js
+50	0	disco.html
+7	0	domsimulation.js
+6	0	eventemitter.js
+47	0	fsmodule/async.js
+28	0	fsmodule/fssync.js
+1	0	fsmodule/promise_new.txt
+41	0	fsmodule/promisesthencatch.js
+2	0	fsmodule/sample.txt
+2	0	fsmodule/student.txt
+7	0	fx.js
+12	0	index.html
+10	0	intro.js
+57	0	keyboardevent.html
+4	0	keybord.js
+27	0	mouseevent.html
+11	0	multiply.html
+960	0	priyanshu.html
+13	0	studentinfo.html
+10	0	studentinfo.js
+17	0	windowevent.html
+6	0	eventemitter.js
+50	0	disco.html
+4	0	keybord.js
+17	0	windowevent.html
+24	0	calculator.html
+0	0	calculator.js
+7	0	fx.js
+10	0	intro.js
+50	0	keyboardevent.html
+27	0	mouseevent.html
+11	0	multiply.html
+13	0	studentinfo.html
+10	0	studentinfo.js

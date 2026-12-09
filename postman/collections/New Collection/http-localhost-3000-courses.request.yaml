@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:3000/courses
+description: ""
+url: http://localhost:3000/courses
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\": 102,\r
+
+    \    \"coursename\": \"DBMS\",\r
+
+    \    \"coursecode\": \"CS301\",\r
+
+    \    \"department\": \"CSE-DS\"\r
+
+    }\r
+
+    \r\n"
+order: 1000
