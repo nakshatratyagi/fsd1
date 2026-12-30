@@ -1,10 +1,10 @@
-# Campus Connext
+# Campus Connect
 
-Campus Connext is a student-focused campus opportunity platform designed to help students discover opportunities, build skills, and stay connected with activities happening around their college.
+Campus Connect is a student-focused campus opportunity platform designed to help students discover opportunities, build skills, and stay connected with activities happening around their college.
 
 ## Overview
 
-Students often miss useful competitions, workshops, events, internships, and other learning opportunities because information is scattered across different groups and platforms. Campus Connext brings these opportunities together in one place.
+Students often miss useful competitions, workshops, events, internships, and other learning opportunities because information is scattered across different groups and platforms. Campus Connect brings these opportunities together in one place.
 
 The platform aims to make campus participation easier by helping students find opportunities that match their interests and skills.
 
